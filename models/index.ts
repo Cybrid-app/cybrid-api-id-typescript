@@ -2,7 +2,6 @@ export * from './AccessTokenIdpModel';
 export * from './AccessTokenListIdpModel';
 export * from './ApplicationIdpModel';
 export * from './ApplicationListIdpModel';
-export * from './ApplicationWithSecretAllOfIdpModel';
 export * from './ApplicationWithSecretIdpModel';
 export * from './AuthorizationIdpModel';
 export * from './AuthorizationListIdpModel';
