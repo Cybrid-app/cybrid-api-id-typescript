@@ -6,6 +6,7 @@ export * from './ApplicationWithSecretIdpModel';
 export * from './AuthorizationIdpModel';
 export * from './AuthorizationListIdpModel';
 export * from './CustomerTokenIdpModel';
+export * from './ErrorResponseDetailsIdpModel';
 export * from './ErrorResponseIdpModel';
 export * from './PatchApplicationIdpModel';
 export * from './PatchAuthorizationIdpModel';
